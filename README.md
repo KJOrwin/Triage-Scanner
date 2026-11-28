@@ -17,9 +17,9 @@ API credentials.
    python main.py
    ```
 
-When prompted, enter each `.ics` file path on its own line, then press Enter
-on a blank line to finish. Then enter how many minutes of uninterrupted free
-time you need. The program checks events across all supplied files and reports
-the next time that duration is available (between 7:00 AM and 11:00 PM,
-without crossing those hours, within the next year). It does not list the
-events. Inputs are snapshots: export them again to get newer events.
+The app opens a window where you can import one or more `.ics` files. All
+imported calendars are included; remove any calendars you do not want to use.
+Enter the number of uninterrupted free-time minutes and choose
+**Find Next Availability**. The result appears in the window. Availability is
+between 7:00 AM and 11:00 PM, without crossing those hours, within the next
+year. Inputs are snapshots: export them again to get newer events.
