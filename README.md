@@ -10,14 +10,16 @@ API credentials.
    download the calendar archive.
 2. Extract the archive and locate the `.ics` files for the calendars you want
    to use.
-3. Install dependencies and pass one or more `.ics` paths to the program:
+3. Install dependencies and start the program:
 
    ```powershell
    python -m pip install -r requirements.txt
-   python main.py .\personal.ics .\work.ics
+   python main.py
    ```
 
-The program combines and sorts events from all supplied files, then shows the
-earliest events. To show more, use
-`python main.py .\personal.ics .\work.ics --max-results 25`.
-Inputs are snapshots: export them again to get newer events.
+When prompted, enter each `.ics` file path on its own line, then press Enter
+on a blank line to finish. Then enter how many minutes of uninterrupted free
+time you need. The program checks events across all supplied files and reports
+the next time that duration is available (between 7:00 AM and 11:00 PM,
+without crossing those hours, within the next year). It does not list the
+events. Inputs are snapshots: export them again to get newer events.
