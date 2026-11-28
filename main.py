@@ -1,4 +1,4 @@
-"""Launch the calendar availability app."""
+"""Launch the Triage Scanner app."""
 
 import tkinter as tk
 

@@ -11,7 +11,7 @@ class ICSImporter:
 
     def __init__(self, root):
         self.root = root
-        self.root.title("Calendar Availability Finder")
+        self.root.title("Triage Scanner")
         self.root.geometry("600x700")
         self.root.configure(bg="#20252e")
 
@@ -19,7 +19,7 @@ class ICSImporter:
 
         tk.Label(
             root,
-            text="Calendar Availability Finder",
+            text="Triage Scanner",
             font=("Arial", 20, "bold"),
             bg="#20252e",
             fg="white"
